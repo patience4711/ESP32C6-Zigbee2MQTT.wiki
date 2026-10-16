@@ -3,7 +3,9 @@ for this project you need:
 * an ESP3C6 with 8mb memory
 
 Optional you can connect an LED and a tactile button. This is convenient when you put the device in a housing.<br><br>
-![min_hardware](https://user-images.githubusercontent.com/12282915/230369969-7a711c03-ca7b-4baa-9a99-e3cf2f364e12.jpg)
+This is an ESP32C6 board with 8M memory<br>
+<img width="400" height="300" alt="esp32c6_board" src="https://github.com/user-attachments/assets/f51fb61f-3ff3-45dc-b6db-8036566c85b0" />
+
 
  
 ## The ESP32C6 
